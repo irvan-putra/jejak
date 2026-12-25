@@ -57,5 +57,5 @@ result is useful, and could become an honest portfolio write-up if shared.
 ### Status
 
 
-Idea stage. No code, no experiments, no results. No license selected; treat the content as an attributed record of an AI conversation, not a licensed work.
+Idea stage. No code, no experiments, no results. AGPL-3.0, see [LICENSE](LICENSE). The content is an attributed record of an AI conversation.
 Built with AI assistance (Instinct and others). Not everything has been reviewed by Irvan.
