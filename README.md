@@ -58,4 +58,7 @@ result is useful, and could become an honest portfolio write-up if shared.
 
 
 Idea stage. No code, no experiments, no results. AGPL-3.0, see [LICENSE](LICENSE). The content is an attributed record of an AI conversation.
+
+The work on this repository is tracked in its [issues](https://github.com/irvan-putra/jejak/issues).
+
 Built with AI assistance (Instinct and others). Not everything has been reviewed by Irvan.
