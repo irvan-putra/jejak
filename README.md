@@ -61,4 +61,10 @@ Idea stage. No code, no experiments, no results. AGPL-3.0, see [LICENSE](LICENSE
 
 The work on this repository is tracked in its [issues](https://github.com/irvan-putra/jejak/issues).
 
+## Roadmap
+
+- [#1 Coverage: there is no page script to measure here](https://github.com/irvan-putra/jejak/issues/1)
+- [#2 Mutation testing: mutmut, the gate and the first measurement](https://github.com/irvan-putra/jejak/issues/2)
+
+
 Built with AI assistance (Instinct and others). Not everything has been reviewed by Irvan.
